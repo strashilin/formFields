@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1198","Успешное заполнение формы и получение алерта","tests","2026-04-09","passed","2026-04-09","","test_positive","",""
+"","1118","Отправка формы с пустым обязательным полем Name","tests","2026-04-09","passed","2026-04-09","","test_negative","",""

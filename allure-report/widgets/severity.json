@@ -1,0 +1,1 @@
+[{"uid":"7121043682ce3483","name":"Успешное заполнение формы и получение алерта","time":{"start":1775712628599,"stop":1775712629797,"duration":1198},"status":"passed","severity":"normal"},{"uid":"b8a10c12d8560ba2","name":"Отправка формы с пустым обязательным полем Name","time":{"start":1775712582288,"stop":1775712583406,"duration":1118},"status":"passed","severity":"normal"}]

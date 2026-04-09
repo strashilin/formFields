@@ -1,0 +1,7 @@
+[
+  "tests/test_negative.py::test_negative",
+  "tests/test_negative.py::test_negative_empty_name",
+  "tests/test_negotive.py::test_negotive",
+  "tests/test_positive.py::test_positive",
+  "tests/test_positive.py::test_positive_form_submission"
+]
