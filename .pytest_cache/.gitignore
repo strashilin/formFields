@@ -1,24 +1,2 @@
-# Виртуальное окружение
-.venv/
-venv/
-env/
-
-# IDE
-.vscode/
-.idea/
-.vs/
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-.pytest_cache/
-*.so
-*.egg
-*.egg-info/
-dist/
-build/
-
-# Логи и временные файлы
-*.log
-*.tmp
+# Created by pytest automatically.
+*
